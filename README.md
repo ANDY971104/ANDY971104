@@ -1,4 +1,3 @@
-## Hi there 👋
 # Hi there, I'm Andrés Felipe Amado 👋
 
 I'm a *Data Analyst* with a *Civil Engineering* background and over *5 years of experience* solving complex technical problems in engineering and BIM environments.
